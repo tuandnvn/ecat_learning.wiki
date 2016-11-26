@@ -19,10 +19,15 @@ Here is how you can replicate the experiments.
 This would produce a directory named logs/run_[year]_[month]_[date]_[hour]_[minute]_[second] with the following structure:
 
 `logs/run_[year]_[month]_[date]_[hour]_[minute]_[second]`
+
 `├── checkpoint`
+
 `├── learning5.py`
+
 `├── logs.log`
+
 `├── model.ckpt`
+
 `└── model.ckpt.meta`
 
 
