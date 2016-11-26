@@ -6,9 +6,17 @@ The version of learning code that we reported in the paper is **learning5.py**. 
 
 # Prerequisite
 
+You would need to install numpy and tensorflow. Tensorflow version 0.11 doesn't support certain calculation I used in the code in GPU, so you would need to run the code on CPU.
 
 # Descriptions
 
+Description of data.
+
+https://github.com/tuandnvn/ecat_learning/wiki/Data
+
+Description of algorithm.
+
+https://github.com/tuandnvn/ecat_learning/wiki/Algorithm
 
 # Run
 
@@ -16,7 +24,7 @@ Here is how you can replicate the experiments.
 
 `python learning5.py train`
 
-This would produce a directory named > logs/run_[year]_[month]_[date]_[hour]_[minute]_[second] with the following structure:
+This would produce a directory named logs/run_year_month_date_hour_minute_second with the following structure:
 
 ```
 logs/run_[year]_[month]_[date]_[hour]_[minute]_[second]
