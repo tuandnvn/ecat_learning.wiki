@@ -22,14 +22,14 @@ https://github.com/tuandnvn/ecat_learning/wiki/Algorithm
 
 Here is how you can replicate the experiments.
 
-`python learning5.py train`
+`python main.py train`
 
 This would produce a directory named logs/run_year_month_date_hour_minute_second with the following structure:
 
 ```
 logs/run_[year]_[month]_[date]_[hour]_[minute]_[second]
 ├── checkpoint
-├── learning5.py
+├── main.py
 ├── logs.log
 ├── model.ckpt
 └── model.ckpt.meta
@@ -37,7 +37,7 @@ logs/run_[year]_[month]_[date]_[hour]_[minute]_[second]
 
 After that you can reuse the trained model at model.ckpt to rerun the test:
 
-`python learning5.py test PATH_TO_MODEL_FILE`
+`python main.py test PATH_TO_MODEL_FILE`
 
 # License
 
