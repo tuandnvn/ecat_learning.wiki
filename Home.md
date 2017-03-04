@@ -2,7 +2,7 @@
 
 After cloning the repository, you should create a directory **logs** to store log files.
 
-The version of learning code that we reported in the paper is **learning5.py**. You could try other versions if you want.
+The version of learning code that we reported in the paper is **main.py**. You could try other versions if you want.
 
 # Prerequisite
 
