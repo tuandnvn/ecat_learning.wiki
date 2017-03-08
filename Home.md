@@ -24,7 +24,11 @@ Here is how you can replicate the experiments.
 
 ```
 python main.py
+```
 
+Script's usage:
+
+```
 usage: [-h] [-t] [-m MODEL]
 
 A script to train and test using LSTM-CRF
@@ -55,7 +59,7 @@ logs/run_[year]_[month]_[date]_[hour]_[minute]_[second]
 
 After that you can reuse the trained model at model.ckpt to rerun the test:
 
-`python main.py test PATH_TO_MODEL_FILE`
+`python main.py -t -m PATH_TO_MODEL_FILE`
 
 # License
 
