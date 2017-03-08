@@ -22,19 +22,25 @@ https://github.com/tuandnvn/ecat_learning/wiki/Algorithm
 
 Here is how you can replicate the experiments.
 
-`python main.py
+```
+python main.py
 
 usage: [-h] [-t] [-m MODEL]
 
 A script to train and test using LSTM-CRF
 
 optional arguments:
+
   -h, --help            show this help message and exit
+
   -t, --test            If set, it is TEST, by default it is TRAIN
+
   -m MODEL, --model MODEL
+
                         Where to save the model or to load the model. By
+
                         default, it is saved to the log dir
-`
+```
 
 This would produce a directory named logs/run_year_month_date_hour_minute_second with the following structure:
 
